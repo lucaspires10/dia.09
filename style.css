@@ -7,7 +7,6 @@ body {
 .quadrado {
   max-width: 900px;
   margin: 0 auto;
-  outline: 2px solid red;
   background-color: white;
   border-radius: 20px;
 }
@@ -15,7 +14,8 @@ img {
   display: block;
   margin: 0 auto;
   padding: 15px;
-  border-radius: 20px;
+  border-radius: 40px;
+  width: 500px;
 }
 #titulo-receita {
   font-style: italic;
@@ -23,7 +23,9 @@ img {
   font-size: 45px;
   font-weight: 300;
   color: #7d4f43;
+  margin-left: 20px;
 }
+
 #resumo {
   font-style: italic;
   color: #4e4e4e;
@@ -36,15 +38,52 @@ h3 {
   color: #7d4f43;
   margin-top: 25px;
   margin-bottom: 12px;
+  margin-left: 20px;
+  line-height: 1.4;
+  font-style: italic;
 }
 
 #preparo {
-  background-color: #e9e0d0;
-  border-radius: 32px;
+  margin-left: 20px;
+  margin-bottom: 8px;
+  line-height: 1.4;
+  background-color: #eeede5;
+  border-radius: 25px;
+  max-width: 90%;
+  margin: 0 auto;
+  padding-top: 3px;
+  padding-bottom: 3px;
 }
 hr {
-  max-width: 65%;
+  max-width: 68%;
 }
 #ingredientes > ul > li {
   margin-bottom: 10px;
+  margin-left: 20px;
+  line-height: 1.4;
+}
+#nutrition {
+  font-style: oblique;
+  margin-bottom: 10px;
+  margin-left: 20px;
+  line-height: 1.4;
+  color: #4e4e4e;
+  text-align: left;
+}
+#como-fazer > ol > li {
+  margin-bottom: 15px;
+  padding-left: 5px;
+  line-height: 1.5;
+}
+table {
+  margin-left: 20px;
+}
+table > thead > tr > td {
+  width: 80;
+  border-collapse: collapse;
+  margin-top: 5px;
+  border-bottom: 1px solid #efeded;
+  padding: 10px 0;
+  color: #555;
+  font-weight: bold;
 }
